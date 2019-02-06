@@ -1,5 +1,5 @@
 # Authority registry infrastructure
-## A tool for managing Amazon CloudFormation Stacks through Github's Pull Requests.
+## Manage Amazon CloudFormation Stacks automatically through Github's Pull Requests.
 
 ### Features:
  Given:
