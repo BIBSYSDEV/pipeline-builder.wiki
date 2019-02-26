@@ -19,9 +19,11 @@ All API-keys are stores as Secrets in SecretsManager. All Secrets are of the typ
 ### SwaggerHub Key
     1. Create an API-key for your SwaggerHub account 
     2. Crate a new Secret with name `swaggerapikey`
-    3. Store a new name
+    3. Store a new key-value pair with key  `swaggerapikey` and value the SwaggerHub generated key
 
-
+### Github keys
+We need to store two keys for Github. One for reading from Github and one for enabling Github to send requests to our service.
+#### Reading from Github
 
 
 * Steps:
