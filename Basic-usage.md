@@ -1,12 +1,28 @@
 # Ad-hoc execution using the Java executable.
 
-* Requirements:
+## Requirements:
     1. An AWS account where your project will be deployed.
     2. You have installed the [AWS CLI client](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-  welcome.html)
     3. You have configured the AWS CLI client to the account you want to build the application.
     4. You have a project in Github that
         1. has a CloudFormation template
         2. has a (possibly empty) CodeBuild specification
+## Required API keys:
+The service creates a REST documentation page in SwaggerHub and it allows integration with Github. Therefore we need to store in AWS 4 API keys.
+    1. An API-key to read from SwaggerHub.
+    2. An API-key to read from Github.
+    3. An API-key that will allow Github to send requests to AWS.
+    4. An API-key for the REST-API of the service that allows arbitrary creations and deletions of AWS stacks.
+
+All API-keys are stores as Secrets in SecretsManager. All Secrets are of the type `Other type of secrets` and are stored as key-value pairs
+
+### SwaggerHub Key
+    1. Create an API-key for your SwaggerHub account 
+    2. Crate a new Secret with name `swaggerapikey`
+    3. Store a new name
+
+
+
 
 * Steps:
     1. Clone the project locally
@@ -25,10 +41,9 @@
    1. An AWS account where your code will be deployed.
    2. A SwaggerHub account.
 
-
 * Steps
-    1. In Github:
-        1. Navigate from your account to Settings->Developer Settings-> Personal Access Tokens. 
+    1. In SwaggerHub:
+        1. Navigate from your account to Account Settings->Api Keys-> . 
         2. Create a token and store it temporarily in clipboard 
     2. In AWS SecretsManager create a new Secret of the type `Other type of secrets`
         1. Name the Secret `github`
@@ -36,6 +51,7 @@
             1. `read_from_github:<Personal Access Tokken>`
             2. `github_webhook_authorization: <arbitrary string>` 
                 * `githbub_web_hook_authorization` is used by Github to operate new stacks
+
 
          
 
