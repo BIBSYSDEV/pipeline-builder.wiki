@@ -22,7 +22,21 @@
 # Ad-hoc execution using the REST-API
 
 * Requirements:
-   1. An AWS account where your code will be deployed
-   2. A SwaggerHub account
-   3
+   1. An AWS account where your code will be deployed.
+   2. A SwaggerHub account.
+
+
+* Steps
+    1. In Github:
+        1. Navigate from your account to Settings->Developer Settings-> Personal Access Tokens. 
+        2. Create a token and store it temporarily in clipboard 
+    2. In AWS SecretsManager create a new Secret of the type `Other type of secrets`
+        1. Name the Secret `github`
+        2. Add two key-value value entries:
+            1. `read_from_github:<Personal Access Tokken>`
+            2. `github_webhook_authorization: <arbitrary string>` 
+                * `githbub_web_hook_authorization` is used by Github to operate new stacks
+
+         
+
 
