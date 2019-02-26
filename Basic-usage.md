@@ -1,8 +1,8 @@
 # Requirements:
-1. [ ] An AWS account where your project will be deployed.
-2. [ ] You have installed the [AWS CLI client](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
-3. [ ] You have configured the AWS CLI client to the account you want to build the application.
-4. [ ] You have a project in Github that
+1.  An AWS account where your project will be deployed.
+2.  You have installed the [AWS CLI client](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
+3.  You have configured the AWS CLI client to the account you want to build the application.
+4.  You have a project in Github that
     1. has a CloudFormation template
     2. has a (possibly empty) CodeBuild specification
 ## Required API keys:
