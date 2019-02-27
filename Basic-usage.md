@@ -28,7 +28,7 @@ We need to store two keys for Github. One for reading from Github, and one for e
 
 #### API-key for Github webhook
 1. Go to the previously generated Secret `github`
-2. Add a new key-value pair with key `github_webhook_authorization` and value an arbitrary String.
+2. Add a new key-value pair with key `github_webhook_authorization` and as a value an arbitrary String.
 
 
 # Ad-hoc execution using the Java executable.
