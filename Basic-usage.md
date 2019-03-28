@@ -7,10 +7,10 @@
     2. has a (possibly empty) CodeBuild specification
 ## Required API keys:
 The service allows integration with Github and it creates a REST documentation page in SwaggerHub. Therefore we need to store in AWS 4 API keys.
-1. An API-key to read from SwaggerHub.
-2. An API-key to read from Github.
-3. An API-key that will allow Github to send requests to AWS (Github webhook).
-4. An API-key for the REST-API of the service that allows arbitrary creations and deletions of AWS stacks.
+1. An API-key to read from Github.
+2. An API-key that will allow Github to send requests to AWS (Github webhook).
+3. An API-key for the REST-API of the service that allows arbitrary creations and deletions of AWS stacks.
+4. An API-key to read from SwaggerHub.
 
 All API-keys are stores as Secrets in SecretsManager. All Secrets are of the type `Other type of secrets` and are stored as key-value pairs
 
