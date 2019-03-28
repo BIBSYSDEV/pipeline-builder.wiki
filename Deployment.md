@@ -1,12 +1,12 @@
-# Score or Before you begin:
+# Scope (or Before you begin)
  This tool needs to be deployed in the AWS account that you aim to build your project. It cannot be used for projects in different accounts.
 # Requirements:
 1.  An AWS account where your project will be deployed.
 2.  You have installed the [AWS CLI client](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 3.  You have configured the AWS CLI client to the account you want to build the application.
-4.  You have a project in Github that
-    1. has a CloudFormation template
-    2. has a (possibly empty) CodeBuild specification
+4.  You have a project in Github that has
+    1. a CloudFormation template
+    2. a (possibly empty) CodeBuild specification
 ## Required API keys:
 The service allows integration with Github and it creates a REST documentation page in SwaggerHub. Therefore we need to store in AWS 4 API keys.
 1. An API-key to read from Github.
@@ -32,8 +32,7 @@ We need to store two keys for Github. One for reading from Github, and one for e
 1. Go to the previously generated Secret `github`
 2. Add a new key-value pair with key `github_webhook_authorization` and as a value an arbitrary String.
 
-
-# Ad-hoc execution using the Java executable.
+# Deployment in AWS 
 ## Requirements
  1. A Github account.
  2. A Swaggerhub account.
@@ -51,23 +50,6 @@ We need to store two keys for Github. One for reading from Github, and one for e
     5. *awsRegion* is the region of the project.
     6. add "debug" if you want to debug the application with a remote (java) debugger
   
-# Ad-hoc execution using the REST-API
-
-* Requirements:
-   1. An AWS account where your code will be deployed.
-   2. A SwaggerHub account.
-
-* Steps
-    1. In SwaggerHub:
-        1. Navigate from your account to Account Settings->Api Keys-> . 
-        2. Create a token and store it temporarily in clipboard 
-    2. In AWS SecretsManager create a new Secret of the type `Other type of secrets`
-        1. Name the Secret `github`
-        2. Add two key-value value entries:
-            1. `read_from_github:<Personal Access Tokken>`
-            2. `github_webhook_authorization: <arbitrary string>` 
-                * `githbub_web_hook_authorization` is used by Github to operate new stacks
-
 
          
 
