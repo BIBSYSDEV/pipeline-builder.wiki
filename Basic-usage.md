@@ -1,3 +1,5 @@
+# Score or Before you begin:
+ This tool needs to be deployed in the AWS account that you aim to build your project. It cannot be used for projects in different accounts.
 # Requirements:
 1.  An AWS account where your project will be deployed.
 2.  You have installed the [AWS CLI client](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
