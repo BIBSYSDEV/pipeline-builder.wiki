@@ -25,14 +25,15 @@ We need to store two keys for Github. One for reading from Github, and one for e
 2. Create a new Secret with name `infrastructure`
 3. Store a new key-value pair with key `read_from_github` and value the the generated github key.
 
+#### API-key for Github webhook
+1. Go to the previously generated Secret `infrastructure`
+2. Add a new key-value pair with key `github_webhook_authorization` and as a value an arbitrary String.
+
 ### SwaggerHub Key
 1. Create an API-key for your SwaggerHub account 
 2. Naviate to the secret with name `infrastructure`
 3. Store a new key-value pair with key  `swaggerapikey` and value the SwaggerHub generated key
 
-#### API-key for Github webhook
-1. Go to the previously generated Secret `infrastructure`
-2. Add a new key-value pair with key `github_webhook_authorization` and as a value an arbitrary String.
 
 # Deployment in AWS 
 ## Requirements
