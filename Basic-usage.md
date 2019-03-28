@@ -6,7 +6,7 @@
     1. has a CloudFormation template
     2. has a (possibly empty) CodeBuild specification
 ## Required API keys:
-The service creates a REST documentation page in SwaggerHub and it allows integration with Github. Therefore we need to store in AWS 4 API keys.
+The service allows integration with Github and it creates a REST documentation page in SwaggerHub. Therefore we need to store in AWS 4 API keys.
 1. An API-key to read from SwaggerHub.
 2. An API-key to read from Github.
 3. An API-key that will allow Github to send requests to AWS (Github webhook).
