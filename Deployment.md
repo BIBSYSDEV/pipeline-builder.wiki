@@ -7,7 +7,8 @@
 4.  You have a project in Github that has
     1. a CloudFormation template
     2. a (possibly empty) CodeBuild specification
-5. You have cloned the project in your Github domain.
+5. You have cloned the project in your Github domain (This is not necessary if you already have access to the BIBSYSDEV Github domain).
+
 ## Required API keys:
 The service allows integration with Github and it creates a REST documentation page in SwaggerHub. Therefore we need to store in AWS 4 API keys.
 1. An API-key to read from Github.
