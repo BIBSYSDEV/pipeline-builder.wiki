@@ -10,7 +10,7 @@ The service allows integration with Github and it creates a REST documentation p
 1. An API-key to read from Github.
 2. An API-key that will allow Github to send requests to AWS (Github webhook).
 3. An API-key for the REST-API of the service that allows arbitrary creations and deletions of AWS stacks.
-4. An API-key to read from SwaggerHub.
+4. An API-key to read from and write to SwaggerHub.
 
 All API-keys are stores as Secrets in SecretsManager. All Secrets are of the type `Other type of secrets` and are stored as key-value pairs
 
@@ -33,8 +33,10 @@ We need to store two keys for Github. One for reading from Github, and one for e
 
 # Ad-hoc execution using the Java executable.
 ## Requirements
-  Store in `SecretsManager` an API key for reading from Github  as described above in the section "Reading from Github"
-
+ 1. A Github account.
+ 2. A Swaggerhub account.
+ 3. Store in `SecretsManager` an API key for reading from Github  as described above in the section "Reading from Github"
+ 4. Store in `SecretsManager` an API key for reading to and writing to Swaggerhub as described above in the section "SwaggerHub Key"
 
 ## Procedure steps
 1. Clone the project locally
