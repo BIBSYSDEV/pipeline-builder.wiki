@@ -44,7 +44,7 @@ We need to store two keys for Github. One for reading from Github, and one for e
     2. *repository* is the name of the repository you want to deploy
     3. *branch* is the branch you want to deploy
     4. *action* is one of `create` or `delete`
-    5. "awsRegion" is the region of the project.
+    5. *awsRegion* is the region of the project.
     6. add "debug" if you want to debug the application with a remote (java) debugger
   
 # Ad-hoc execution using the REST-API
