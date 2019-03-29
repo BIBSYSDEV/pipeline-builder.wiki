@@ -48,13 +48,16 @@ We need to store two keys for Github. One for reading from Github, and one for e
 ## Procedure steps
 1. Clone the project locally
 2. [Build the code](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Build-the-code) 
-3. Run the code using command `python run.py <owner> <repository> <branch> <action> <awsRegion> [debug]` where
+3. Run the code using the command `python run.py <owner> <repository> <branch> <action> <awsRegion> [debug]` where
     1. *owner* is the Github account name
     2. *repository* is the name of the repository you want to deploy
     3. *branch* is the branch you want to deploy
     4. *action* is one of `create` or `delete`
     5. *awsRegion* is the region of the project.
     6. add "debug" if you want to debug the application with a remote (java) debugger
+
+
+
   
 
          
