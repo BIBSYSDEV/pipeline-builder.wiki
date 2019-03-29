@@ -7,4 +7,4 @@ For deploying the service we need to store in AWS `System Manager` the following
  * `infrastructure-certificate-arn`: The ARN of a certificate stored in `Certificate Manager`
 
 ## Important!
-You should not edit a parameter, because each edit generates a new version of the parameter. The service looks only at the first version of each parameter
+You should not edit a parameter, because each edit generates a new version of the parameter. The service looks only at the first version of each parameter. If you want to change the value of a parameter you have to **delete and re-create** the parameter
