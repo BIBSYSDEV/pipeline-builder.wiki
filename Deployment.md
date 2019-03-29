@@ -9,13 +9,12 @@
     2. a (possibly empty) CodeBuild specification
 5. You have cloned the project in your Github domain (This is not necessary if you already have access to the BIBSYSDEV Github domain).
 
-
 # Deployment in AWS 
+
 ## Requirements
  1. A Github account.
  2. A Swaggerhub account.
- 3. Store in `SecretsManager` an API key for reading from Github  as described above in the section "Reading from Github"
- 4. Store in `SecretsManager` an API key for reading to and writing to Swaggerhub as described above in the section "SwaggerHub Key"
+ 3. [Set up API keys](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Required-API-Keys) 
 
 ## Procedure steps
 1. Clone the project locally
