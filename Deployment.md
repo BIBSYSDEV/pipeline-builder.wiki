@@ -31,9 +31,12 @@ We need to store two keys for Github. One for reading from Github, and one for e
 
 ### SwaggerHub Key
 1. Create an API-key for your SwaggerHub account 
-2. Naviate to the secret with name `infrastructure`
+2. Navigate to the secret with name `infrastructure`
 3. Store a new key-value pair with key  `swaggerapikey` and value the SwaggerHub generated key
 
+### REST-service key
+1. Navigate to the secret with name "infrastructure"
+2. Store a new key-value pair with key "buildbranch" and value and arbitrary string. 
 
 # Deployment in AWS 
 ## Requirements
