@@ -15,7 +15,7 @@
  1. A Github account.
  2. A Swaggerhub account.
  3. [Set up API keys](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Required-API-Keys) 
- 4. [Set up Parameters](https://www.google.com)
+ 4. [Set up Parameters](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Setting-up-parameters)
 
 ## Procedure steps
 1. Clone the project locally
