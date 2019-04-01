@@ -7,7 +7,7 @@
 4.  You have a project in Github that has
     1. a CloudFormation template
     2. a (possibly empty) CodeBuild specification
-5. You have forked the project in your Github domain (This is not necessary if you already have access to the BIBSYSDEV Github domain).
+5. You have forked the project `pipeline-builder` in your Github domain (This is not necessary if you already have access to the BIBSYSDEV Github domain).
 
 # Deployment in AWS 
 
