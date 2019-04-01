@@ -4,7 +4,7 @@
 
 ## Finding out the static URL for the Github webhook.
 ### Alternative 1.
-One alternative is to navigate to the the Swaggerhub account and the API that you specified during the deployment phase. 
+One alternative is to navigate to the Swaggerhub account and the API that you specified during the deployment phase. 
 The URL that you need is the server address shown by the API plus the `/github` path. Example `https://example.com/github`
 
 ### Alterantive 2. 
