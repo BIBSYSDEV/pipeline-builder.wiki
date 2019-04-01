@@ -18,7 +18,7 @@
  4. [Set up Parameters](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Setting-up-parameters)
 
 ## Procedure steps
-1. Clone the project locally
+1. Clone the **forked** project locally
 2. [Build the code](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Build-the-code) 
 3. Run the code using the command `python run.py <owner> <repository> <branch> <action> <awsRegion> [debug]` where
     1. *owner* is the Github account name
