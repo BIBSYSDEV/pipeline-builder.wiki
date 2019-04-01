@@ -26,6 +26,7 @@
     3. *branch* is `master`
     4. *action* is  `create`
     5. *awsRegion* is the region of the project.
+ 4. After the CloudFormation stack and CodePipeline pipeline have been created, navigate to `CodePipeline` and open the pipeline of the infrastructure project. Then click to the button `Enable transition` above the ``ProdStack'' in order to enable the deployment of the production stack.
 
 
 
