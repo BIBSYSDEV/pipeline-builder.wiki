@@ -33,8 +33,9 @@
 ## Completion
 When all steps of the pipeline have completed  successfully, the Pipeline Builder service has been deployed.
 At this point you have the following resources available:
- 1. An API endpoint that is listening for requests from a Github Webhook.
- 2. An API endpoint that allows you to administrate the CloucFomration stacks.
+ 1. An API endpoint (Github endpoint) that is listening for requests from a Github Webhook.
+ 2. An API endpoint (Admin endpoint) that allows you to administrate the CloucFomration stacks.
+
 Both these endpoints are described in the Swaggerhub page that is defined by the given [parameters](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Setting-up-parameters)
 
 
