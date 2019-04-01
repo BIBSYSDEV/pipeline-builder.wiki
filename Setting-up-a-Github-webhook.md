@@ -8,4 +8,5 @@ One alternative is to navigate to the Swaggerhub account and the API that you sp
 The URL that you need is the server address shown by the API plus the `/github` path. Example `https://example.com/github`
 
 ### Alterantive 2. 
+Second alternative is to navigate to AW
 
