@@ -21,11 +21,16 @@
 1. Clone the **forked** project locally
 2. [Build the code](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Build-the-code) 
 3. Run the code using the command `python run.py <owner> <repository> <branch> <action> <awsRegion> [debug]` where
-    1. *owner* is your Github account name
+    1. *owner* is the account under which you have cloned the project
     2. *repository* is the name of the forked repository
     3. *branch* is `master`
     4. *action* is  `create`
     5. *awsRegion* is the AWS region of the project.
+
+Example:
+     
+    python run.py BIBSYSDEV pipeline-builder master create eu-west-1
+
  4. After the CloudFormation stack and CodePipeline pipeline have been created, navigate to `CodePipeline` and open the pipeline of the infrastructure project. Then click to the button `Enable transition` above the ``ProdStack'' in order to enable the deployment of the production stack. 
 
 ![Enable transition](https://github.com/BIBSYSDEV/pipeline-builder-docs/blob/master/enable_transition.jpeg)
