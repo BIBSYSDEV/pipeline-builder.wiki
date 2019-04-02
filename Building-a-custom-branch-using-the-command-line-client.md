@@ -21,7 +21,7 @@ where:
 
 Example: 
     
-    python run.py BIBSYSDEB pipeline_builder master create eu-west-1
+    python run.py BIBSYSDEV pipeline_builder master create eu-west-1
  
  
 
