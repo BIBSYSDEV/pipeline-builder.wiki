@@ -6,7 +6,7 @@
  1. A project with a structure defined by a *CloudFormation* template
  2. A *Github* repository containing the code
 
-Then `authority-registry-infrastructure` can do the following:
+Then `pipeline-builder` does the following:
 
 * **Create/Destroy a CloudFormation stack for any branch in Github** by running the tool locally at the user's computer
 *  **Create/Destroy a CloudFormation stack for any branch in Github** by using a dedicated **RestAPI** 
