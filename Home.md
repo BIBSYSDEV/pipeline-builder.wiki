@@ -1,4 +1,4 @@
-# Authority registry infrastructure
+# Pipeline Builder
 ## Manage Amazon CloudFormation Stacks automatically through Github's Pull Requests.
 
 ### Features:
