@@ -4,3 +4,4 @@ Contents:
     * [Parameters](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Setting-up-parameters)
 * Usage 
     * [Setup a Github webhook](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Setting-up-a-Github-webhook)
+    * [Build custom branch](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Building-a-custom-branch-using-the-command-line-client)
