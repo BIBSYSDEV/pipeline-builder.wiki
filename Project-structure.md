@@ -3,8 +3,8 @@ Pipeline Builder has some minimal requirements regarding the projects that deplo
 1. A CloudFormation template with the following properties:
     1. The filename is  `template.yml` 
     2. The template defines the following parameters: "ProjectId","Stage","Branch","CodeBucket","InitFunctionName", and "DestroyFunctionName". All of them are of type `String`.
-    3. An `AWS::Serverless::Function` or an `AWS::Lambda::Function`` with the property `FunctionName` equal to the value of the parameter `InitFunctionName`.
-    4. An `AWS::Serverless::Function` or an `AWS::Lambda::Function`` with the property `FunctionName` equal to the value of the parameter `DestroyFunctionName`.
+    3. An `AWS::Serverless::Function` or an `AWS::Lambda::Function` with the property `FunctionName` equal to the value of the parameter `InitFunctionName`.
+    4. An `AWS::Serverless::Function` or an `AWS::Lambda::Function` with the property `FunctionName` equal to the value of the parameter `DestroyFunctionName`.
 
 
 
