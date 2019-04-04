@@ -3,9 +3,8 @@
 # Requirements:
 1.  An AWS account where your project will be deployed.
 2.  You have installed the [AWS CLI client](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
-3.  You have configured the AWS CLI client to the account you want to build the application.
-
-5. You have forked the project `pipeline-builder` in your Github domain (This is not necessary if you already have access to the BIBSYSDEV Github domain).
+3.  You have configured the AWS CLI client to the account you want to build the application. (IAM -> Security Credentials and `aws configure`)
+4. You have forked the project `pipeline-builder` in your Github domain (This is not necessary if you already have access to the BIBSYSDEV Github domain).
 
 # Deployment in AWS 
 
