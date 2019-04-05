@@ -10,7 +10,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 
 
 ## Requirements for the `template.yml` file.
-
+You can always refer to this [example file](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects/blob/master/template.yml)
 ### Requirement 1.A : Template Parameters
 The template file needs to have the following parameters:
 
