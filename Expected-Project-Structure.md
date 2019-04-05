@@ -11,7 +11,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 
 ## Requirements for the `template.yml` file.
 ### Example file
-You can always refer to this [example file](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects/blob/master/template.yml) that satisfies all requirements
+You can always refer to this [example file](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects/blob/master/template.yml) that satisfies all requirements.
 ### Requirement 1.A : Template Parameters
 The template file needs to have the following parameters:
 
@@ -46,4 +46,19 @@ These functions do not need to do anything if all the resources can be configure
 ### Requirement 1.C : Add a Transform section
 Add the Serverless transform macros in your project by  adding this line before setting the parameters of the project.
    `Transform: AWS::Serverless-2016-10-31`
+
+
+## Requirements for the `buildspec.yml` file.
+
+### Build phase: 
+  In the build phase of the file the last command of the build phase should be the following: 
+    
+ ` cloudformation package --template template.yml --s3-bucket $S3_BUCKET --output-template template-export.yml `
+
+This command copies the code and all the resources to the `$S3_BUCKET` and transforms the local paths of the file `template.yml` to S3 paths.
+
+## Requirements for the `testspec.yml` file
+
+Except for it being a valid buildspec file, there are no other requirements for this file.
+
       
