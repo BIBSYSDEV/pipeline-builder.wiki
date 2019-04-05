@@ -13,7 +13,7 @@ In the following, we will assume that we will be using the original sample proje
 
 ## Procedure steps:
 1. Navigate to your AWS account
-    * Add a secret for reading from github as described [here](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Required-API-Keys)
+    * Add an API key for reading from github as described [here](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Required-API-Keys)
 1. Clone the Pipeline Builder locally to a folder (e.g `pipeline-builder`)
 2. [Build](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Build-the-code) the project.
 3. Run the following command:
