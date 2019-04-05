@@ -40,7 +40,6 @@ These functions do not need to do anything if all the resources can be configure
 
 **Function names**: The `FunctionName` property for the functions should be `!Ref InitFunctionName` and `!Ref DestroyFunctionName` respectively. 
 
-
 **Example functions**:  The project [pipeline-builder-sample-projects](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects) provides two examples of functions. One in Java and one embedded in the CloudFormation template in Javascript. Both functions have no functionality. The just return a success message to CodePipeline.
 
 ### Requirement 1.C : Add a Transform section
