@@ -10,21 +10,30 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 
 
 ## Requirements for the `template.yml` file.
+
+### Requirement 1.A : Template Parameters
 The template file needs to have the following parameters:
-     ` Parameters:
-         ProjectId:
-          Type: String
-        Stage:
-         Type: String
-         Description: Deployment stage. E.g. test, prod, etc.
-        Branch:
-         Type: String
-       CodeBucket:
-         Type: String
-       InitFunctionName:
-        Type: String
-      DestroyFunctionName:
-        Type:  String `
+
+    Parameters:
+      ProjectId:
+       Type: String
+       Description: Automatically generated ProjectId based on repository and branch
+     Stage:
+      Type: String
+      Description: Deployment stage. Either TEST or FINAL
+     Branch:
+      Type: String
+      Description: The Git branch
+     CodeBucket:
+      Type: String
+      Description: Automatically generated bucket where the code is stored
+     InitFunctionName:
+      Type: String
+      Description: Automatically generated name for the initialization function
+     DestroyFunctionName:
+      Type:  String
+      Description: Automatically generated name for the destroy function 
+      
 
 Pipeline Builder has some minimal requirements regarding the projects that deploys. It assumes that the projects have the following:
 1. A CloudFormation template with the following properties:
