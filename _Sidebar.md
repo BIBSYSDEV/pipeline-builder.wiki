@@ -1,7 +1,7 @@
 # Contents:
 * [Home](https://github.com/BIBSYSDEV/pipeline-builder/wiki)
 * [Build](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Build-the-code)
-* [Example Usage] (https://github.com/BIBSYSDEV/pipeline-builder/wiki/Run-locally-and-deploy-an-example-project-in-AWS) 
+* [Example Usage](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Run-locally-and-deploy-an-example-project-in-AWS) 
 
 ***
 * [Deployment](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Deployment)
