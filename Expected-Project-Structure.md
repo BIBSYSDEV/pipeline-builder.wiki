@@ -36,8 +36,14 @@ The template file needs to have the following parameters:
 
 ### Requirement 1.B: Init and Destroy functions
  The template file needs to define two lambda functions. One for resource initialization (InitFunction) after the stack has been created and for undoing the initialization (DestroyFunction) before the stack is deleted. 
-
 These functions do not need to do anything if all the resources can be configured during the stack creation by the provided CloudFormation file. 
 
+**Function names**: The `FunctionName` property for the functions should be `!Ref InitFunctionName` and `!Ref DestroyFunctionName` respectively. 
+
+
 **Example functions**:  The project [pipeline-builder-sample-projects](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects) provides two examples of functions. One in Java and one embedded in the CloudFormation template in Javascript. Both functions have no functionality. The just return a success message to CodePipeline.
+
+### Requirement 1.C : Add a Transform section
+Add the Serverless transform macros in your project by  adding this line before setting the parameters of the project.
+   `Transform: AWS::Serverless-2016-10-31`
       
