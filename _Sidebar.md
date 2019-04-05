@@ -1,4 +1,4 @@
-Contents:
+# Contents:
 * [Home](https://github.com/BIBSYSDEV/pipeline-builder/wiki)
 * [Build](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Build-the-code)
 * [Deployment](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Deployment)
