@@ -2,7 +2,7 @@
 
 ## Requirements:
 1. You have an AWS account
-2. You have installed and configured the AWS CLI client
+2. You have installed and [configured](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Configure-your-AWS-account) the AWS CLI client
 3. You have acceess to the [example project](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects).
     * If you do not belong to the BIBSYSDEV group, you can **fork** the project
 
