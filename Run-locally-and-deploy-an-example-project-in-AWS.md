@@ -18,8 +18,8 @@ In the following, we will assume that we will be using the original sample proje
 2. [Build](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Build-the-code) the project.
 3. Run the following command:
     `python run.py BIBSYSDEV pipeline-builder-sample-projects master create <awsRegion> `
-     where 
-       * awsRegion: an AWS region, such as eu-west-1.
+     
+   where:  awsRegion: an AWS region, such as eu-west-1.
 4. In AWS CloudFormation you should be able to see the stack that will build the pipeline. 
 5. After the pipeline stack has been created, go to CodePipelines and select the newly created pipeline
 6. After completion of the test or the final stage (or any other time) run the following command:
