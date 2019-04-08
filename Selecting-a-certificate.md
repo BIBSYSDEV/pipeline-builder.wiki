@@ -1,0 +1,2 @@
+When you choose a certificate with a wildcard, e.g. `*.entitydata.unit.no` you can use it for all addresses of the form
+`something.entitydata.unit.no`. However it is not valid if you have dots in the prefix, e.g. `something.else.entitydata.unit.no`
