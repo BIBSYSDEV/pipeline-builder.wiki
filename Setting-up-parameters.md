@@ -1,5 +1,5 @@
 # Required parametes
-For deploying the service we need to store in AWS `System Manager` the following parameters:
+For deploying the service we need to store in AWS System Manager's (Parameter Store)[https://github.com/BIBSYSDEV/pipeline-builder-docs/blob/master/parameter-store.jpeg] the following parameters:
  * `INFRASTRUCTURE_URL` : The URL from which our service will be available. e.g. 
  * `HOSTED_ZONE_NAME`   : The name of the Route53 hosted zone used in this account
  * `SWAGGER_API_OWNER`  : SwaggerHub username or organization name
@@ -9,7 +9,7 @@ For deploying the service we need to store in AWS `System Manager` the following
 In case you do not want to set-up a static URL you should still setup the parameters with dummy values. For example
  * `INFRASTRUCTURE_URL` : `NOURL`. 
  * `HOSTED_ZONE_NAME`   : `NOZONE`
- * `INFRASTRUCTURE-CERTIFICATE-ARN`: `NOURL`
+ * `INFRASTRUCTURE-CERTIFICATE-ARN`: `NOCERT`
  * `SWAGGER_API_OWNER`  : SwaggerHub username or organization name
  * `INFRASTRUCTURE_SWAGGER_API_ID` : SwaggerHub API id 
 
