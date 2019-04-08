@@ -11,7 +11,7 @@ All API-keys are stores as Secrets in SecretsManager. All Secrets are of the typ
 We need to store two keys for Github. One for reading from Github, and one for enabling Github to send requests to our service.
 #### Reading from Github
 1. In your Github account page, navigate to  Account Settings -> Developer Settings -> Personal access tokens  and create an API-key
-2. Create a new Secret with name `infrastructure`
+2. [Create a new Secret](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Storing-secrets-in-AWS) with name `infrastructure`
 3. Store a new key-value pair with key `read_from_github` and value the the generated github key.
 
 #### API-key for Github webhook
@@ -21,8 +21,8 @@ We need to store two keys for Github. One for reading from Github, and one for e
 ### SwaggerHub Key
 1. Create an API-key for your SwaggerHub account 
 2. Navigate to the secret with name `infrastructure`
-3. Store a new key-value pair with key  `swaggerapikey` and value the SwaggerHub generated key
+3. [Store a new key-value pair](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Storing-secrets-in-AWS) with key  `swaggerapikey` and value the SwaggerHub generated key
 
 ### REST-service key
 1. Navigate to the secret with name "infrastructure"
-2. Store a new key-value pair with key "buildbranch" and value and arbitrary string. 
+2. [Store a new key-value pair](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Storing-secrets-in-AWS) with key "buildbranch" and value and arbitrary string. 
