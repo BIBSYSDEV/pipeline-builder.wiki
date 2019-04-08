@@ -20,3 +20,5 @@ In case you do not want to set-up a static URL you should still setup the parame
 
 ## Important!
 You should not edit a parameter, because each edit generates a new version of the parameter. The service looks only at the first version of each parameter. If you want to change the value of a parameter you have to **delete and re-create** the parameter
+
+## Note: Be sure to save the parameters in the correct AWS Region!
