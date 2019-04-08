@@ -6,7 +6,7 @@ For deploying the service we need to store in AWS System Manager's (Parameter St
     * **Important!!** A valid hosted zone name must end with a dot! 
  * `SWAGGER_API_OWNER`  : SwaggerHub username or organization name
  * `INFRASTRUCTURE_SWAGGER_API_ID` : SwaggerHub API id 
- * `INFRASTRUCTURE-CERTIFICATE-ARN`: The ARN of a certificate stored in `Certificate Manager`
+ * `INFRASTRUCTURE-CERTIFICATE-ARN`: The ARN of a [certificate](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Selecting-a-certificate) stored in `Certificate Manager`
 
 In case you do not want to set-up a static URL you should still setup the parameters with dummy values. For example
  * `INFRASTRUCTURE_URL` : `NOURL`. 
