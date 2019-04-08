@@ -10,7 +10,7 @@
 
 ## Requirements
  1. A Github account.
- 2. A Swaggerhub account.
+ 2. A Swaggerhub account (Logging in with your Github account is enough).
  3. [Set up the API keys](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Required-API-Keys) 
  4. [Set up the Parameters](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Setting-up-parameters)
 
