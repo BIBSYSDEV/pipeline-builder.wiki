@@ -1,6 +1,16 @@
 # Pipeline Builder
 ## Manage Amazon CloudFormation Stacks automatically through Github's Pull Requests.
 
+Pipeline Builder builds and destroys automatically an AWS CodePipeline for every Pull-Request of a Github project (repository).
+The CodePipeline has the following steps:
+1. Pull from Github
+2. Build the code
+3. Create a stack for end-to-end testing
+4. Run a (possibly empty) set of end-to-end tests.
+5. Destroy the test stack.
+6. (Optional) Create a new (final) stack to run your service in production.
+
+
 ### Features:
  Given:
  1. A project with a structure defined by a *CloudFormation* template
