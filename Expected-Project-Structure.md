@@ -10,6 +10,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 3. A CodeBuild buildspec file with name `testspec.yml`
    * This file defines the commands that need to be executed for running end-to-end tests.
 
+***Unclear what these are and where the values come from***
 
 ## Requirements for the `template.yml` file.
 ### Example file
@@ -38,6 +39,9 @@ The template file needs to have the following parameters:
       Description: Automatically generated name for the destroy function 
 
 ### Requirement 1.B: Init and Destroy functions
+
+***Describe the usefulness of these methods***
+
  The template file needs to define two lambda functions. One for resource initialization (InitFunction) after the stack has been created and for undoing the initialization (DestroyFunction) before the stack is deleted. 
 These functions do not need to do anything if all the resources can be configured during the stack creation by the provided CloudFormation file. 
 
