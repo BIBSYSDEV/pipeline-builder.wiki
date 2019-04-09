@@ -16,7 +16,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 ### Example file
 You can always refer to this [example file](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects/blob/master/template.yml) that satisfies all requirements.
 ### Requirement 1.A : Template Parameters
-The template file needs to have the following parameters:
+The template file needs to define the parameters shown below. These parameters all filled in *automatically* by the Pipeline Builder. You do not need to set any default values or pass any values for these parameters.
 
     Parameters:
       ProjectId:
