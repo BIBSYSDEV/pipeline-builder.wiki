@@ -1,6 +1,6 @@
 ![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Need to discuss this section***
 
-The  Pipeline Builder has some minimal requirements regarding the projects that deploys. It requires the existence of certain files, and it requires the existence of specific content in some of these files.
+The  Pipeline Builder has some minimal requirements regarding the projects that deploys. It requires the existence of certain files, and it requires the existence of specific content in some of these files. More details about the parameters can be found [here](https://github.com/BIBSYSDEV/pipeline-builder/wiki/CloudFormation-template-parameters-description)
 # Required files
  Pipline Builder requires 3 files: 
 1. A CloudFormation template with name `template.yml`
