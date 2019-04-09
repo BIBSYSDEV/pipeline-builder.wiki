@@ -60,7 +60,7 @@ Add the Serverless transform macros in your project by  adding this line before 
 ## Requirements for the `buildspec.yml` file.
 
 ### Build phase: 
-  In the build phase of the file the last command of the build phase should be the following: 
+  In the build phase of the file, the last command of the build phase should be the following: 
     
  ` cloudformation package --template template.yml --s3-bucket $S3_BUCKET --output-template template-export.yml `
 
