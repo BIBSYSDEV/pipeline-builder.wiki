@@ -1,4 +1,4 @@
-- ![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Need to discuss this section***
+![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Need to discuss this section***
 
 The  Pipeline Builder has some minimal requirements regarding the projects that deploys. It requires the existence of certain files, and it requires the existence of specific content in some of these files.
 # Required files
@@ -10,7 +10,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 3. A CodeBuild buildspec file with name `testspec.yml`
    * This file defines the commands that need to be executed for running end-to-end tests.
 
-***Unclear what these are and where the values come from***
+![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Unclear what these are and where the values come from***
 
 ## Requirements for the `template.yml` file.
 ### Example file
@@ -40,7 +40,7 @@ The template file needs to have the following parameters:
 
 ### Requirement 1.B: Init and Destroy functions
 
-***Describe the usefulness of these methods***
+![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Describe the usefulness of these methods***
 
  The template file needs to define two lambda functions. One for resource initialization (InitFunction) after the stack has been created and for undoing the initialization (DestroyFunction) before the stack is deleted. 
 These functions do not need to do anything if all the resources can be configured during the stack creation by the provided CloudFormation file. 
