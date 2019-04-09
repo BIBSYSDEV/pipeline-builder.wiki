@@ -1,6 +1,6 @@
 ![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Need to discuss this section***
 
-The  Pipeline Builder has some minimal requirements regarding the projects that deploys. It requires the existence of certain files, and it requires the existence of specific content in some of these files. More details about the parameters can be found [here](https://github.com/BIBSYSDEV/pipeline-builder/wiki/CloudFormation-template-parameters-description)
+The  Pipeline Builder has some minimal requirements regarding the projects that deploys. It requires the existence of certain files, and it requires the existence of specific content in some of these files.
 # Required files
  Pipline Builder requires 3 files: 
 1. A CloudFormation template with name `template.yml`
@@ -17,6 +17,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 You can always refer to this [example file](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects/blob/master/template.yml) that satisfies all requirements.
 ### Requirement 1.A : Template Parameters
 The template file needs to define the parameters shown below. These parameters all filled in *automatically* by the Pipeline Builder. You do not need to set any default values or pass any values for these parameters.
+ More details about the parameters can be found [here](https://github.com/BIBSYSDEV/pipeline-builder/wiki/CloudFormation-template-parameters-description)
 
     Parameters:
       ProjectId:
