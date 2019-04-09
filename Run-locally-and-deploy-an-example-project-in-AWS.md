@@ -1,4 +1,4 @@
-# Deploying  a sample project in AWS Code Pipeline from your PC.
+# Deploying  a sample project in AWS Code Pipeline
 
 ## Requirements:
 1. You have an AWS account
