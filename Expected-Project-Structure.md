@@ -27,7 +27,7 @@ The template file needs to have the following parameters:
       Description: The Git branch
      CodeBucket:
       Type: String
-      Description: Automatically generated bucket where the code is stored
+      Description: Automatically generated S3 bucket where the code is stored
      InitFunctionName:
       Type: String
       Description: Automatically generated name for the initialization function
