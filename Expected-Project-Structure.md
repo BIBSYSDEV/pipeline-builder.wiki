@@ -50,6 +50,9 @@ These functions do not need to do anything if all the resources can be configure
 **Example functions**:  The project [pipeline-builder-sample-projects](https://github.com/BIBSYSDEV/pipeline-builder-sample-projects) provides two examples of functions. One in Java and one embedded in the CloudFormation template in Javascript. Both functions have no functionality. The just return a success message to CodePipeline.
 
 ### Requirement 1.C : Add a Transform section
+
+![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Why*?***
+
 Add the Serverless transform macros in your project by  adding this line before setting the parameters of the project.
    `Transform: AWS::Serverless-2016-10-31`
 
