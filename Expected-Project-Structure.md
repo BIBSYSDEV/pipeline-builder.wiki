@@ -1,4 +1,4 @@
-***Need to discuss this section***
+- ![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Need to discuss this section***
 
 The  Pipeline Builder has some minimal requirements regarding the projects that deploys. It requires the existence of certain files, and it requires the existence of specific content in some of these files.
 # Required files
