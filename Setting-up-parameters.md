@@ -1,4 +1,4 @@
-# Required parametes
+# Required parameters
 For deploying the service we need to store in AWS System Manager's (Parameter Store)[https://github.com/BIBSYSDEV/pipeline-builder-docs/blob/master/parameter-store.jpeg] the following parameters:
  * `INFRASTRUCTURE_URL` : The URL from which our service will be available. e.g. `infr.my-service.unit.no.`
     * **Important!!** A valid URL must end with a dot! 
