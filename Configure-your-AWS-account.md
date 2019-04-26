@@ -4,4 +4,4 @@
 3. Generate an AccessKey.
 4. Open a terminal and write `aws configure`
 5. Enter the Access Key Id and password as instructed
-6. For default output format enter `json` unless you wish to use something else
+   * For default output format enter `json` unless you wish to use something else
