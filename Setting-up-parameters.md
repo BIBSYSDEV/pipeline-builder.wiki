@@ -10,7 +10,7 @@ For deploying the service we need to store in AWS System Manager's (Parameter St
 
 In case you do not want to set-up a static URL you should still setup the parameters with dummy values. For example
  * `INFRASTRUCTURE_URL` : `NOURL`. 
- * `HOSTED_ZONE_NAME`   : `NOZONE`
+ * `HOSTED_ZONE_NAME`   : `NOZONE.` (Do not forget the ".")
  * `INFRASTRUCTURE_CERTIFICATE_ARN`: `NOCERT`
  * `SWAGGER_API_OWNER`  : SwaggerHub username or organization name
  * `INFRASTRUCTURE_SWAGGER_API_ID` : SwaggerHub API id 
