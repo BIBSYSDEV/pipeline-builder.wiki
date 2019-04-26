@@ -10,7 +10,7 @@ All API-keys are stores as Secrets in SecretsManager. All Secrets are of the typ
 ### Github keys
 We need to store two keys for Github. One for reading from Github, and one for enabling Github to send requests to our service.
 #### Reading from Github
-1. In your Github account page, navigate to  Account Settings -> Developer Settings -> Personal access tokens  and create an API-key
+1. In your Github account page, navigate to  Account Settings -> Developer Settings -> Personal access tokens  and create an [API-key](https://github.com/settings/tokens/new)
 2. [Create a new Secret](https://github.com/BIBSYSDEV/pipeline-builder/wiki/Storing-secrets-in-AWS) with name `infrastructure`
 3. Store a new key-value pair with key `read_from_github` and value the the generated github key.
 
