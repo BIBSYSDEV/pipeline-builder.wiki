@@ -19,7 +19,7 @@
 2. [Build the code](https://github.com/BIBSYSDEV/authority-registry-infrastructure/wiki/Build-the-code) 
 3. Run the code using the command `python run.py <owner> <repository> <branch> <action> <awsRegion> [debug]` where
     1. *owner* is the account under which you have cloned the project
-    2. *repository* is the name of the forked repository
+    2. *repository* is the name of the forked pipeline-builder repository
     3. *branch* is `master`
     4. *action* is  `create`
     5. *awsRegion* is the AWS region of the project.
