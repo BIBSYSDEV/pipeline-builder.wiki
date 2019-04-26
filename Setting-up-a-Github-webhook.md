@@ -11,8 +11,9 @@ The URL that you need is the server address shown by the API plus the `/github` 
 Second alternative is to navigate to the published Api Stage and export the Swagger documentation. In the documentation, you can find the server address. 
 
 ## Creating a GithubWebhook
- 1.Copy the  URL for the Github webhook as described above.
-     * **(don't forget to add the `/github` endpoint in the end of the URL)**. 
+
+ 1. Copy the  URL for the Github webhook as described above.
+     * __Don't forget to add the `/github` endpoint in the end of the URL.__ 
  2. Navigate to the Github repository that you want to deploy
  3. Go to `Settings` --> `Webhooks`
  4. Click to add a webhook.
