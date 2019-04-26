@@ -10,7 +10,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 3. A CodeBuild buildspec file with name `testspec.yml`
    * This file defines the commands that need to be executed for running end-to-end tests.
 4. A policy document json file with name `createStackRolePolicyDocument.json` 
-  * This document defines the policies that will allow CodePipeline to create and deploy the resources of the deployed service.
+   * This document defines the policies that will allow CodePipeline to create and deploy the resources of the deployed service.
 
 
 ![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Unclear what these are and where the values come from***
