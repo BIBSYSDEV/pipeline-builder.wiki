@@ -10,7 +10,7 @@ The  Pipeline Builder has some minimal requirements regarding the projects that 
 3. A CodeBuild buildspec file with name `testspec.yml`
    * This file defines the commands that need to be executed for running end-to-end tests.
 4. A policy document json file with name `createStackRolePolicyDocument.json` 
-   * This document defines the policies that will allow CodePipeline to create and deploy the resources of the deployed service.
+   * This document defines the policies that will allow CodePipeline to create and deploy the resources of the deployed service (See comment at the end of the page).
 
 
 ![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Unclear what these are and where the values come from***
@@ -74,4 +74,12 @@ This command copies the code and all the resources to the `$S3_BUCKET` and trans
 
 Except for it being a valid buildspec file, there are no other requirements for this file.
 
-      
+
+## Comments
+
+### Comment 1. 
+
+The file `createStackRolePolicyDocument.json` defines the policies for creating the services of the service being deployed. If for example, our service requires an EC2 instance, then our  `createStackRolePolicyDocument.json` file might contain an "ec2:startInstances" policy.  
+
+Any policies that are necessary for our service to run should be defined in the CloudFormation template `template.yml`. For example, if our EC2 instance is a server accessing a Dynamo database then probably we would need to add an access policy in the `template.yml` such as `dynamodb:UpdateItem`. 
+   
