@@ -47,7 +47,9 @@ The template file needs to define the parameters shown below. These parameters a
 ![#ff0000](https://placehold.it/15/ff000/000000?text=+) ***Describe the usefulness of these methods***
 
  The template file needs to define two lambda functions. One for resource initialization (InitFunction) after the stack has been created, and one for undoing the initialization (DestroyFunction) before the stack is deleted. 
-These functions do not need to do anything if all the resources can be configured during the stack creation by the provided CloudFormation file. 
+These functions do not need to do anything, if all the resources can be configured during the stack creation by the provided CloudFormation file. 
+
+The purpose of the InitFunction is to perform deploy operations that cannot be done through a CloudFormation template file. For example, InitFunction could link an AWS resource with an external resource, such as publishing an APIGateway documentation to SwaggerHub. 
 
 **Function names**: The `FunctionName` property for the functions should be `!Ref InitFunctionName` and `!Ref DestroyFunctionName` respectively. 
 
@@ -59,7 +61,7 @@ These functions do not need to do anything if all the resources can be configure
 
 Add the Serverless transform macros in your project by  adding this line before setting the parameters of the project.
    `Transform: AWS::Serverless-2016-10-31`
-This is required for transforming [AWS::Serverless::Function](https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#resource-types)
+This is required for transforming [AWS::Serverless](https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#resource-types) resources to normal AWS resources.
 
 ## Requirements for the `buildspec.yml` file.
 
